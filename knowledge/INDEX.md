@@ -12,15 +12,15 @@
 | [platforms.md](platforms.md) | Цифры и механики платформ: Threads (ER, реплаи, экстраполяция — RU-данных нет), Telegram (лимиты, длина по прогретости, превью), лонгриды (дочитываемость, CTA, timing per-platform) | Жанровые скиллы `tg-post`/`threads`/`article`; вопрос «как лучше по платформе» |
 | [arsenal.md](arsenal.md) | Индекс арсенала: 6 своих скиллов + опциональные MCP + внешние скиллы офиса (если установлены) | По запросу «под это есть приём»; подбор инструмента |
 | [capabilities-map.md](capabilities-map.md) | Карта возможностей + онбординг «что умеешь» + fallback-матрица деградации без MCP | Первый контакт; нет MCP/голоса |
-| [styles/INDEX.md](styles/INDEX.md) | Витрина 4 стилей-пресетов (universal · expert · provocative · storyteller) + механика дефолта и онбординга; файлы стилей рядом, грузить ПОСЛЕ выбора | Голос-резолюция упёрлась в «нет ни дефолта, ни voice.md»; «покажи стили», «смени стиль», пункт 6 развилки |
+| [styles/INDEX.md](styles/INDEX.md) | Витрина 4 стилей-пресетов (universal · expert · provocative · storyteller) + механика дефолта и онбординга; файлы стилей рядом, грузить ПОСЛЕ выбора | «покажи стили», «смени стиль», пункт 6 развилки |
 | [longread-architecture.md](longread-architecture.md) | Архитектура длинного текста 5-15К знаков: контракт с читателем, 6 блоков, reset-маркеры, callback, самопроверка | Внутри `article` — статьи/лонгриды/presell |
 
 ## Не в этой папке, но канон
 
 - **Голос автора** — `knowledge/voice.md` (собирается скиллом `voice-learning`
-  из 5-20 текстов автора; при первой установке файла нет — каркас для ручной
+  из разнообразных текстов автора; при первой установке файла нет — каркас для ручной
   сборки лежит в `../templates/voice.md.template`).
 - **Память** — `../memory.md`, `../failures.md`, `../wins.md` (append-only;
   grep failures по теме перед задачей).
-- **Скиллы** — `.claude/skills/` (6 штук: tg-post, threads, article,
+- **Скиллы** — `skills/` в паке (6 штук: tg-post, threads, article,
   post-refine, anti-slop, voice-learning). Роутинг-триггеры — в `../core.md`.
