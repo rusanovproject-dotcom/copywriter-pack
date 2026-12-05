@@ -21,3 +21,7 @@ knowledge/voice.md.archive/
 # OS thumbnails
 Thumbs.db
 ehthumbs.db
+
+# Приватные пробы и контрольные записи автора
+.voice-eval/
+clients/*/brand/voice.md

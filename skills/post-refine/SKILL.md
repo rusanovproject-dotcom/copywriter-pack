@@ -39,7 +39,7 @@ description: >
 
 ## Контекст перед работой
 
-1. `knowledge/voice.md` — голос-константа (без него — стоп → `/voice-learning`)
+1. Прочитай активный профиль по core (при чистом старте — `knowledge/styles/default.md`).
 2. `knowledge/leads-matrix.md` — правила матрицы, совместимость осей, цикл, форматы
 3. `knowledge/craft.md` §0-2 — сами оси (awareness, 6 лидов, LF8)
 4. `knowledge/craft-rubric.md` — рубрика A-F для критика
